@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "payload": {
+    "provider": "groq",
+    "result": {
+      "contributions": [],
+      "quantitative_findings": [],
+      "primary_limitation": "not stated",
+      "novelty_score": 5
+    },
+    "_meta": {
+      "provider": "groq",
+      "model": "llama-3.3-70b-versatile",
+      "latency_ms": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0.0
+    }
+  }
+}

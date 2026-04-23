@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "payload": {
+    "section": "introduction",
+    "mode": "auto",
+    "provider": "groq",
+    "original": "The rapid expansion of transformer-based natural language processing has been accompanied by an\nequally rapid escalation in the resource requirements of state-of-the-art models. While this trend has been\nproductive in the cloud setting, where compute is abundant, it has increasingly excluded important\ndeployment scenarios: mobile assistants, in-vehicle voice interfaces, and low-power IoT devices that\ncannot accommodate models exceeding tens of megabytes. Several lines of work have addressed this\nexclusion, including knowledge distillation, quantisation, and architectural modifications. We focus on the\nthird category.\nThis paper makes three contributions. First, we introduce EdgeFormer, a transformer variant designed\nspecifically for edge deployment. Second, we conduct an empirical evaluation across three NLP tasks and\nfour hardware targets, showing that EdgeFormer achieves Pareto-dominant trade-offs between accuracy\nand latency in the resource-constrained regime. Third, we release our implementation and trained\ncheckpoints to support reproducibility.",
+    "rewritten": "Mock rewritten passage from groq.",
+    "preserved_terms": [],
+    "metrics": {
+      "readability_flesch": 66.4,
+      "grade_level": 5.24,
+      "ngram_overlap_4": 0.0,
+      "plagiarism_reduction_pct": 100.0,
+      "jaccard_similarity": 0.0,
+      "coherence": 1.0,
+      "original_words": 147,
+      "rewritten_words": 5,
+      "compression_ratio": 0.034
+    },
+    "_meta": {
+      "provider": "groq",
+      "model": "llama-3.3-70b-versatile",
+      "latency_ms": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0.0
+    }
+  }
+}

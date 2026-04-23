@@ -1,0 +1,58 @@
+{
+  "paper_id": "8379538d42c2",
+  "metadata": {
+    "title": "(anonymous)",
+    "author": "(anonymous)",
+    "page_count": 2
+  },
+  "sections": [
+    {
+      "name": "abstract",
+      "title": "Abstract",
+      "word_count": 98,
+      "preview": "Deploying transformer-based language models on edge devices remains challenging because of the\nmemory and compute requirements of standard self-attention. In this paper we propose EdgeFormer, a\nlightweight transformer variant that combines \u2026"
+    },
+    {
+      "name": "introduction",
+      "title": "Introduction",
+      "word_count": 138,
+      "preview": "The rapid expansion of transformer-based natural language processing has been accompanied by an\nequally rapid escalation in the resource requirements of state-of-the-art models. While this trend has been\nproductive in the cloud setting, whe\u2026"
+    },
+    {
+      "name": "related_work",
+      "title": "Related Work",
+      "word_count": 82,
+      "preview": "Prior work on efficient transformers can be grouped into three categories. Sparse attention methods such\nas Longformer and BigBird reduce the quadratic cost of self-attention by restricting each query to attend\nover a structured subset of k\u2026"
+    },
+    {
+      "name": "methodology",
+      "title": "Methodology",
+      "word_count": 125,
+      "preview": "EdgeFormer replaces the multi-head self-attention block of a standard transformer with a two-stage\nmodule: a linear-attention computation operating in O(n d^2) time, followed by a depth-wise separable\nconvolution that captures local positio\u2026"
+    },
+    {
+      "name": "results",
+      "title": "Results",
+      "word_count": 70,
+      "preview": "EdgeFormer achieves an average GLUE score of 81.3, compared to 83.1 for BERT-base, a 1.8\npercentage point gap. The model has 26 million parameters versus 110 million for BERT-base, a 4.2x\nreduction. On a Raspberry Pi 4 inference benchmark, \u2026"
+    },
+    {
+      "name": "discussion",
+      "title": "Discussion",
+      "word_count": 69,
+      "preview": "The accuracy gap of 1.8 points is small but consistent across tasks, suggesting that the linear-attention\napproximation incurs a uniform cost rather than catastrophically failing on a subset of inputs. The\ndepth-wise separable convolution c\u2026"
+    },
+    {
+      "name": "conclusion",
+      "title": "Conclusion",
+      "word_count": 42,
+      "preview": "We presented EdgeFormer, a lightweight transformer for edge inference, and demonstrated that it\nachieves substantial efficiency gains with modest accuracy degradation. Future work will explore\nquantisation-aware training and integration wit\u2026"
+    },
+    {
+      "name": "references",
+      "title": "References",
+      "word_count": 41,
+      "preview": "[1] Vaswani et al. (2017). Attention Is All You Need. NeurIPS 30.\n[2] Devlin et al. (2019). BERT: Pre-training of Deep Bidirectional Transformers. NAACL.\n[3] Choromanski et al. (2021). Rethinking Attention with Performers. ICLR.\n[4] Howard \u2026"
+    }
+  ]
+}

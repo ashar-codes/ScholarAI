@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "payload": {
+    "section": "methodology",
+    "mode": "single",
+    "provider": "groq",
+    "original": "EdgeFormer replaces the multi-head self-attention block of a standard transformer with a two-stage\nmodule: a linear-attention computation operating in O(n d^2) time, followed by a depth-wise separable\nconvolution that captures local positional structure. The feed-forward block is unchanged. We train\nEdgeFormer using masked language modelling on the same corpus as BERT-base (BookCorpus and\nEnglish Wikipedia), with a peak learning rate of 1e-4 and a batch size of 256 on 8 A100 GPUs for 200,000\n\nsteps.\nFor downstream evaluation we fine-tune EdgeFormer on three tasks from the GLUE benchmark: SST-2\n(sentiment analysis), MNLI (natural language inference), and STS-B (semantic textual similarity).\nHyperparameters are selected by grid search over learning rate and batch size on the development set;\nfinal numbers are reported on the official test sets.",
+    "rewritten": "Mock rewritten passage from groq.",
+    "preserved_terms": [],
+    "metrics": {
+      "readability_flesch": 66.4,
+      "grade_level": 5.24,
+      "ngram_overlap_4": 0.0,
+      "plagiarism_reduction_pct": 100.0,
+      "jaccard_similarity": 0.0098,
+      "coherence": 1.0,
+      "original_words": 132,
+      "rewritten_words": 5,
+      "compression_ratio": 0.038
+    },
+    "_meta": {
+      "provider": "groq",
+      "model": "llama-3.3-70b-versatile",
+      "latency_ms": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0.0
+    }
+  }
+}

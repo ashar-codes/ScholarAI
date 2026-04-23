@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "payload": {
+    "provider": "groq",
+    "result": {
+      "reference_entry": "Mock reference (n.d.).",
+      "parenthetical": "(Mock, n.d.)",
+      "narrative": "Mock (n.d.)",
+      "suggested_supporting_work_types": []
+    },
+    "_meta": {
+      "provider": "groq",
+      "model": "llama-3.3-70b-versatile",
+      "latency_ms": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "cost_usd": 0.0
+    }
+  }
+}

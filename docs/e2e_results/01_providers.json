@@ -1,0 +1,38 @@
+[
+  {
+    "name": "groq",
+    "model": "llama-3.3-70b-versatile",
+    "speed": 10,
+    "quality": 8,
+    "price_in_per_1k": 0.00059,
+    "price_out_per_1k": 0.00079,
+    "configured": false
+  },
+  {
+    "name": "openai",
+    "model": "gpt-4o-mini",
+    "speed": 7,
+    "quality": 9,
+    "price_in_per_1k": 0.00015,
+    "price_out_per_1k": 0.0006,
+    "configured": false
+  },
+  {
+    "name": "gemini",
+    "model": "gemini-2.0-flash",
+    "speed": 8,
+    "quality": 8,
+    "price_in_per_1k": 0.0001,
+    "price_out_per_1k": 0.0004,
+    "configured": false
+  },
+  {
+    "name": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "speed": 8,
+    "quality": 10,
+    "price_in_per_1k": 0.0008,
+    "price_out_per_1k": 0.004,
+    "configured": false
+  }
+]
